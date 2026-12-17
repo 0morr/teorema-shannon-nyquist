@@ -43,7 +43,7 @@ Como $20\,\text{Hz} > 10\,\text{Hz}$, se satisface el criterio de muestreo consi
 
 La reconstrucción ideal se expresa como:
 
-$$x_r(t)=\sum_{n=-\infty}^{\infty}x[n]\,\operatorname{sinc}\left(\frac{t-nT_s}{T_s}\right)$$
+$$x_r(t)=\sum_{n=-\infty}^{\infty}x[n]\,\mathrm{sinc}\left(\frac{t-nT_s}{T_s}\right)$$
 
 En el notebook se utiliza una suma finita de muestras. Por ello, pueden aparecer diferencias, especialmente cerca de los extremos del intervalo.
 
