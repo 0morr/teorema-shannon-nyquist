@@ -35,7 +35,7 @@ Como $8\,\text{Hz} < 10\,\text{Hz}$, no se satisface el criterio para la compone
 
 ### Muestreo adecuado: 20 Hz
 
-Como \(20\,\text{Hz} > 10\,\text{Hz}\), se satisface el criterio de muestreo considerado en esta simulación.
+Como $20\,\text{Hz} > 10\,\text{Hz}$, se satisface el criterio de muestreo considerado en esta simulación.
 
 ![Muestreo adecuado](docs/images/muestreo-adecuado.png)
 
