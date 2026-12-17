@@ -120,8 +120,8 @@ También puedes abrir el notebook directamente en [Google Colab](https://colab.r
 
 - La señal contiene componentes de 2 Hz y 5 Hz.
 - La frecuencia máxima es 5 Hz y el doble de esta frecuencia es 10 Hz.
-- Con \(f_s=8\,\text{Hz}\) aparece aliasing.
-- Con \(f_s=20\,\text{Hz}\) se cumple el criterio de muestreo utilizado.
+- Con $f_s=8\,\text{Hz}$ aparece aliasing.
+- Con $f_s=20\,\text{Hz}$ se cumple el criterio de muestreo utilizado.
 - La interpolación sinc permite aproximar la reconstrucción ideal; en esta implementación la suma es finita y el intervalo de observación también lo es.
 
 > **Nota:** la simulación es una demostración numérica. En sistemas reales, el muestreo suele ir precedido de un filtro antialias analógico para limitar las componentes por encima de la banda de interés.
